@@ -1,0 +1,29 @@
+[16-Nov-2026 13:21:28 Europe/Berlin] Test error message
+[16-Nov-2026 13:24:00 Europe/Berlin] PHP Warning:  Undefined variable $name in X:\xampp\htdocs\batch73\13.error_handling.php on line 58
+[16-Nov-2026 13:24:29 Europe/Berlin] PHP Warning:  include(abc.php): Failed to open stream: No such file or directory in X:\xampp\htdocs\batch73\13.error_handling.php on line 61
+[16-Nov-2026 13:24:29 Europe/Berlin] PHP Warning:  include(): Failed opening 'abc.php' for inclusion (include_path='X:\xampp\php\PEAR') in X:\xampp\htdocs\batch73\13.error_handling.php on line 61
+[16-Nov-2026 13:24:41 Europe/Berlin] PHP Warning:  require(abc.php): Failed to open stream: No such file or directory in X:\xampp\htdocs\batch73\13.error_handling.php on line 61
+[16-Nov-2026 13:24:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Failed opening required 'abc.php' (include_path='X:\xampp\php\PEAR') in X:\xampp\htdocs\batch73\13.error_handling.php:61
+Stack trace:
+#0 {main}
+  thrown in X:\xampp\htdocs\batch73\13.error_handling.php on line 61
+[16-Nov-2026 13:25:25 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined function hello() in X:\xampp\htdocs\batch73\13.error_handling.php:60
+Stack trace:
+#0 {main}
+  thrown in X:\xampp\htdocs\batch73\13.error_handling.php on line 60
+[16-Nov-2026 13:26:08 Europe/Berlin] PHP Fatal error:  Uncaught TypeError: add(): Argument #1 ($a) must be of type int, string given, called in X:\xampp\htdocs\batch73\13.error_handling.php on line 69 and defined in X:\xampp\htdocs\batch73\13.error_handling.php:66
+Stack trace:
+#0 X:\xampp\htdocs\batch73\13.error_handling.php(69): add('hello')
+#1 {main}
+  thrown in X:\xampp\htdocs\batch73\13.error_handling.php on line 66
+[16-Nov-2026 13:26:36 Europe/Berlin] PHP Fatal error:  Uncaught DivisionByZeroError: Division by zero in X:\xampp\htdocs\batch73\13.error_handling.php:72
+Stack trace:
+#0 X:\xampp\htdocs\batch73\13.error_handling.php(72): intdiv(10, 0)
+#1 {main}
+  thrown in X:\xampp\htdocs\batch73\13.error_handling.php on line 72
+[16-Nov-2026 13:30:23 Europe/Berlin] PHP Fatal error:  Uncaught InvalidArgumentException: Invalid age in X:\xampp\htdocs\batch73\13.error_handling.php:84
+Stack trace:
+#0 X:\xampp\htdocs\batch73\13.error_handling.php(89): age(-5)
+#1 {main}
+  thrown in X:\xampp\htdocs\batch73\13.error_handling.php on line 84
+[16-Nov-2026 13:33:23 Europe/Berlin] Cannot divide by zero
